@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+{% if get_sub  %}
+
+   <h1>{{get_sub}}</h1>
+
+
+    {# <!-- {% for subject,mark in get_sub.items() %}
+
+    {% if mark>=90 %}
+        <h2 style="color:green;">{{subject}} - GRADE A</h2>
+    {% elif mark>=80 %}
+        <h2 style="color:blue;">{{subject}} - GRADE B</h2>
+    {% else %}
+        <h2 style="color:red;">{{subject}} - GRADE C</h2>
+    {% endif %}
+    
+    {% endfor %} -->#}
+
+
+    <table border="3" cellpadding="10" cellspacing="0">
+        <tr>
+            <th>Subjects</th>
+            <th>GRADE</th>
+        </tr>
+{% for subject,mark in get_sub.items() %}
+
+        <tr>
+            <td>{{subject}}</td>
+            <td>{{mark}}</td>
+        </tr>
+ {% endfor %}
+
+
+
+       <tr>
+        <td>
+            <a href="{{ url_for('get_add' , id=24) }}">Result</a>
+        </td>
+
+    
+        <td>{{get_result}}</td>    
+       </tr>
+    </table>
+
+{% elif get_result  %}
+    <h1>Your Result is: {{get_result}}</h1>
+{% endif %}
+
+    
+    
+</body>
+</html>

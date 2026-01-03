@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flask CRUD (No DB)</title>
+</head>
+<body>
+
+<h2>Add User</h2>
+<form action="/add" method="post">
+    Name: <input type="text" name="name" required>
+    Email: <input type="email" name="email" required>
+    <button type="submit">Add</button>
+</form>
+
+<hr>
+
+<h2>User List</h2>
+
+<table border="1" cellpadding="10">
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Actions</th>
+    </tr>
+
+    {% for user in users %}
+   <tr>
+    <td>{{ user.id }}</td>
+    <td>{{ user.name }}</td>
+    <td>{{ user.email }}</td>
+    <td>
+        <a href="{{ url_for('edit_user', id=user.id) }}">Edit</a> |
+        <a href="{{ url_for('delete_user', id=user.id) }}">Delete</a>
+    </td>
+</tr>
+
+    {% endfor %}
+</table>
+
+</body>
+</html>

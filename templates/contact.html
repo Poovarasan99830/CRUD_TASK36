@@ -1,0 +1,35 @@
+
+{% extends "index.html" %}
+
+
+{% block content %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+</head>
+<body>
+    <h1> Students Contact Us</h1>
+    <P>Feel free to reach out to us at any time.</P>
+
+  <form  method="post">
+
+        <label >Username:</label>
+        <input type="text"  name="username"><br><br>
+        
+        <label for="email">Email:</label>
+        <input id="email" name="age" required><br><br>
+        
+
+        
+        <button type="submit">Submit</button>
+  </form>
+
+
+</body>
+</html>
+
+{% endblock %}

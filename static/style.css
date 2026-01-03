@@ -1,0 +1,15 @@
+
+h1{
+    color:red;
+    font-size: 40px;
+    text-shadow: 2px 2px 5px blue;
+
+}
+
+
+li{
+    font-size: 20px;
+    color: green;
+    font-weight: bold;
+    
+    list-style-type: square;}
